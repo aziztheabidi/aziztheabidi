@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/azizabidi"><img src="btn-linkedin.svg" height="44" alt="Connect on LinkedIn"></a>
 </p>
 
-I'm **Aziz Abidi**, AI Solutions Architect and founder of [Insiyon](https://www.insiyon.com). I turn business problems into AI SaaS products, web apps and mobile apps, and stay with them until real customers are using them.
+I'm **Aziz Abidi**, AI Solutions Architect. I turn business problems into AI SaaS products, web apps and mobile apps, and stay with them until real customers are using them.
 
 In 8+ years I've worked on **70+ web apps** and **30+ mobile apps**. One fuel delivery platform I led from first MVP to version 2 now serves **600+ recurring customers**.
 
